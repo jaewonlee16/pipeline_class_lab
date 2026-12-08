@@ -1,0 +1,40 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Edit(/notes/**)",
+      "Write(/notes/**)"
+    ],
+    "ask": [
+      "Bash(pip install*)",
+      "Bash(*pip install*)",
+      "Bash(*kituv.py*)",
+      "Bash(*-m venv*)",
+      "Bash(uv venv*)",
+      "Edit(/requirements/**)",
+      "Edit(/requirements.txt)",
+      "Edit(/.claude/**)",
+      "Write(/.claude/**)",
+      "Bash(*manage.py migrate*)"
+    ],
+    "deny": [
+      "Bash(git commit*)",
+      "Bash(git tag*)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean*)",
+      "Edit(/tests/expected/**)",
+      "Write(/tests/expected/**)",
+      "Edit(/.venv/**)",
+      "Write(/.venv/**)",
+      "Bash(.venv/bin/python manage.py migrate*)",
+      "Edit(/bakerydemodb)",
+      "Write(/bakerydemodb)"
+    ]
+  }
+}
