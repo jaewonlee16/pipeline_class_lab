@@ -1,0 +1,47 @@
+{
+ "header": [
+  "Search results",
+  "You searched for “bread”"
+ ],
+ "result_links_sorted": [
+  [
+   "Bagel",
+   "/breads/bagel/"
+  ],
+  [
+   "Black bread",
+   "/breads/black-bread/"
+  ],
+  [
+   "Bread and Circuses",
+   "/blog/bread-circuses/"
+  ],
+  [
+   "The Great Icelandic Baking Show",
+   "/blog/icelandic-baking/"
+  ],
+  [
+   "The Greatest Thing Since Sliced Bread",
+   "/blog/sliced-bread/"
+  ],
+  [
+   "The Joy of (Baking) Soda",
+   "/blog/joy-baking-soda/"
+  ]
+ ],
+ "results_sorted": [
+  "Bagel",
+  "Black bread",
+  "Blog post:",
+  "Blog post:",
+  "Blog post:",
+  "Blog post:",
+  "Bread",
+  "Bread",
+  "Bread and Circuses",
+  "The Great Icelandic Baking Show",
+  "The Greatest Thing Since Sliced Bread",
+  "The Joy of (Baking) Soda"
+ ],
+ "status": 200
+}

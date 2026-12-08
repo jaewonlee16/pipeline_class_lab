@@ -1,0 +1,29 @@
+{
+ "locations": [
+  [
+   "Akranes",
+   "/locations/akranes/"
+  ],
+  [
+   "Hof",
+   "/locations/new-york/"
+  ],
+  [
+   "Höfn",
+   "/locations/hofn/"
+  ],
+  [
+   "Reykjavik",
+   "/locations/reykjavik/"
+  ],
+  [
+   "Selfoss",
+   "/locations/wellington/"
+  ],
+  [
+   "Vik",
+   "/locations/london/"
+  ]
+ ],
+ "status": 200
+}

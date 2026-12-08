@@ -1,0 +1,11 @@
+{
+ "mon_10h": [
+  "This location is currently open"
+ ],
+ "mon_20h": [
+  "Sorry, this location is currently closed"
+ ],
+ "sun_10h": [
+  "Sorry, this location is currently closed"
+ ]
+}

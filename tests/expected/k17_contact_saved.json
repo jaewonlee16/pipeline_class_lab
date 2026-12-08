@@ -1,0 +1,25 @@
+{
+ "mails": [
+  {
+   "body_lines": [
+    "Body: Do you sell rye bread?",
+    "Purpose: Question",
+    "Subject: Hello bakery",
+    "Your Email: kim@example.com",
+    "Your Name: Kim"
+   ],
+   "subject": "Contact message from Wagtail Demo site",
+   "to": [
+    "us@example.com"
+   ]
+  }
+ ],
+ "saved": 1,
+ "saved_values": {
+  "body": "Do you sell rye bread?",
+  "purpose": "Question",
+  "subject": "Hello bakery",
+  "your_email": "kim@example.com",
+  "your_name": "Kim"
+ }
+}
